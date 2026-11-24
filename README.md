@@ -7,7 +7,7 @@
 <!-- Publications & Data Access -->
 [![arXiv: 2610.05552](https://img.shields.io/badge/arXiv-2610.05552-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.05552)
 [![Paper: npj Digital Medicine](https://img.shields.io/badge/Paper-npj%20Digital%20Medicine-00599C?style=flat-square&logo=springer&logoColor=white)](https://doi.org/10.1038/s41746-025-02211-y)
-[![PhysioNet: Under Review](https://img.shields.io/badge/PhysioNet-Under%20Review-orange?style=flat-square)](https://physionet.org/content/scai-sci-gait/)
+[![PhysioNet: 10.13026/rjsm-p475](https://img.shields.io/badge/PhysioNet-10.13026%2Frjsm--p475-1f6feb?style=flat-square)](https://doi.org/10.13026/rjsm-p475)
 
 <br/>
 
@@ -23,8 +23,8 @@
 
 > [!IMPORTANT]
 > **The data are not hosted in this repository.** The optical motion capture trials, SMPL body model sequences,
-> 3D renders, and clinical metadata contain sensitive patient information. The dataset release is currently under
-> review at **[PhysioNet](https://physionet.org/content/scai-sci-gait/)** for credentialed access under a Data Use Agreement
+> 3D renders, and clinical metadata contain sensitive patient information. The dataset is hosted at
+> **[PhysioNet](https://doi.org/10.13026/rjsm-p475)** (available from Nov. 25, 2026, 9:00 a.m. America/New_York) for credentialed access under a Data Use Agreement
 > that strictly prohibits any attempt to identify or re-identify a participant.
 >
 > This repository provides the official documentation, complete data dictionary, interactive 3D viewers, data loading
@@ -256,10 +256,10 @@ CameraHMR pipeline also needs `torch`, `pytorch3d` and `smplx`; see
 ## Getting the data
 
 > [!NOTE]
-> The dataset release is currently under review at PhysioNet. Access will be enabled upon completion of the review.
+> The dataset is available on PhysioNet at [https://doi.org/10.13026/rjsm-p475](https://doi.org/10.13026/rjsm-p475) from **Nov. 25, 2026, 9:00 a.m. (America/New_York)**.
 
 1. Get credentialed access on
-   [PhysioNet](https://physionet.org/content/scai-sci-gait/) and sign the data use agreement once published.
+   [PhysioNet](https://doi.org/10.13026/rjsm-p475) and sign the data use agreement.
 2. Download the release and check it:
    ```bash
    cd RELEASE_v1.5_SCAI-SCI-Gait
@@ -425,7 +425,6 @@ in SCI:
 
 If you use the dataset or the code, please cite the dataset:
 
-<!-- TODO(release): the DOI from the published PhysioNet project -->
 ```bibtex
 @misc{scai_sci_gait_dataset,
   title        = {{SCAI-SCI Gait Dataset}: Motion Capture of Overground Walking in Adults with Spinal Cord Injury},
@@ -433,8 +432,8 @@ If you use the dataset or the code, please cite the dataset:
   howpublished = {PhysioNet},
   year         = {2026},
   note         = {Version 1.5},
-  doi          = {10.13026/TODO},
-  url          = {https://physionet.org/content/scai-sci-gait/}
+  doi          = {10.13026/rjsm-p475},
+  url          = {https://doi.org/10.13026/rjsm-p475}
 }
 ```
 
